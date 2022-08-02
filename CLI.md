@@ -18,7 +18,7 @@ bvw embed -a img \                # use `img` embedding algorithm
     -i input.mp4 -o output.mp4 \  # set input and output video path
     -k 123 \                      # set 123 as key
     -str 1.0 \                    # set watermarking strength (the default is 1.0)
-    -j 8 \                        # run in parallel with 8 processes (use all logical CPU cores if not specified)
+    -j 8                          # run in parallel with 8 processes (use all logical CPU cores if not specified)
 ```
 
 ### Extraction
@@ -58,7 +58,7 @@ bvw embed -a seq \                # use `seq` embedding algorithm
     -k 123 456 789 \              # set [123, 456, 789] as keys (please ensure the number of keys work for the sequence)
     -str 1.0 \                    # set watermarking strength (the default is 1.0)
     -l 1 \                        # set length of each segment in sec (the default is 1)
-    -j 8 \                        # run in parallel with 8 processes (use all logical CPU cores if not specified)
+    -j 8                          # run in parallel with 8 processes (use all logical CPU cores if not specified)
 ```
 
 ### Extraction
