@@ -43,7 +43,7 @@ bvw extract -a img \              # use `img` algorithm for extraction
 
 ### Embedding
 
-The following command watermarks the sequence 2012 into the video with three keys (123, 456, 789) in parallel with 8 processes. Each number in the sequence represents an index of the key from the keys list. For example, 2012 can be interpreted as [456, 123, 456, 789].
+The following command watermarks the sequence 2012 into the video with three keys [123, 456, 789] in parallel with 8 processes. Each number in the sequence represents the index of the key from the keys list. For example, 2012 can be interpreted as [456, 123, 456, 789].
 
 ```shell
 bvw embed -a seq -wm 2012 -i input.mp4 -o output.mp4 -k 123 456 789 -j 8
@@ -63,7 +63,7 @@ bvw embed -a seq \                # use `seq` embedding algorithm
 
 ### Extraction
 
-The following command extracts a sequence(watermark) with key 123 456 789 from the video and write the sequence into OUTPUT_FILE.
+The following command extracts a sequence(watermark) with key [123, 456, 789] from the video and write the sequence into OUTPUT_FILE.
 
 ```shell
 bvw extract -a seq -i input.mp4 -o OUTPUT_FILE -k 123 456 789
