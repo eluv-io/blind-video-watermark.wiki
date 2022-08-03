@@ -4,5 +4,5 @@
 - **Usage**
   - [CLI](CLI)
   - [Lib](Lib)
-- **Algorithm**
+- **Algorithms**
   - [Results](Results)
