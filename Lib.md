@@ -1,3 +1,3 @@
 ## Examples
 
-Play with the examples [here](https://github.com/eluv-io/blind-video-watermark/tree/main/examples) and read the comments inside for details. Take a look at this [file](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/example_dtcwt_img.py) for usage of the `img` watermarking technique. Take a look at this [file](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/example_dtcwt_key.py) for usage of the `seq` watermarking technique.
+Play with the examples [here](https://github.com/eluv-io/blind-video-watermark/tree/main/examples) and read the comments inside for details. Refer this [file](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/example_dtcwt_img.py) for usage of the `img` watermarking technique and this [file](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/example_dtcwt_key.py) for usage of the `seq` watermarking technique.
