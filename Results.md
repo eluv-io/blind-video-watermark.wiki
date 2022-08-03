@@ -9,13 +9,17 @@ This page covers comparisons of payload, performance, imperceptibility and robus
 
 `img`: This algorithm embeds a text image as watermark with good imperceptibility. Although it's aimed at strong robustness of watermark in each frame, the recommended usage is to watermark every frame of a short segment (at least 1 sec) to guarantee strong enough robustness against transcoding.
 
-`seq`: This algorithm embeds a completely invisible watermark into a video segment (1 ~ 2 sec) based on a key provided by the user. It's designed to detect whether a segment is watermarked by a specific key or not. By watermarking different segments with different keys, A/B fragments encoding can be achieved. It also works for pre-release content by watermarking with a unique key per user.
+`seq`: This algorithm embeds a completely invisible watermark into a video segment (1 ~ 2 sec) based on a key provided by the user. It's designed to detect whether a segment is watermarked by a specific key or not. By watermarking different segments with different keys, A/B fragments encoding can be achieved. It also works for pre-release content by watermarking with a unique key per user, though the extraction time scales with the number of users in this case.
 
 Read these papers for a deep understanding: [10.1109/TIFS.2008.927421](https://doi.org/10.1109/TIFS.2008.927421), [10.1109/TIFS.2014.2338274](https://doi.org/10.1109/TIFS.2014.2338274)
 
 Potential pitfalls: [10.1109/TSP.2004.833867](https://doi.org/10.1109/TSP.2004.833867)
 
 ## Payload
+
+`img`: the watermark is a text image of size approximately $\frac{h}{8}:\frac{w}{8}$ if the input frame size is $h:w$. Refer to the sample [watermark](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/wms/wm.jpg).
+
+`seq`: The key must be between $0$ and $2^{32} - 1$. The exact payload depends on use cases (A/B fragments encoding or others).
 
 ## Performance
 
