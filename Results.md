@@ -32,4 +32,21 @@ Potential pitfalls: [10.1109/TSP.2004.833867](https://doi.org/10.1109/TSP.2004.8
 
 ## Imperceptibility
 
+| Algorithm | Imperceptibility |  PSNR  |   SSIM  |
+|:---------:|:----------------:|:------:|:-------:|
+|   `img`   |       Good       | 49.508 | 0.98407 |
+|   `seq`   |       Best       | 49.672 | 0.98565 |
+
+Note: PSNR and SSIM can't represent the imperceptibility of watermarks for human eyes.
+
 ## Robustness
+
+|                       | `img` | `seq` |                                                                                               Remarks                                                                                              |
+|:---------------------:|:-----:|:-----:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|      Compression      |  Yes  |  Yes  |                                                                                                                                                                                                    |
+|        Resizing       |  Yes  |  Yes  |                                                                                   Original frame size is required                                                                                  |
+|        Cropping       |  Yes  |  Yes  |                                          Certain preprocessing is required for cropped video for `img` <br>Use `slow` mode to extract watermark for `seq`                                          |
+|        Rotation       |  Yes  |  Yes  | It's necessary to rotate video back if the angle of rotation is too large.<br>Refer to [10.1109/TIFS.2014.2338274](https://doi.org/10.1109/TIFS.2014.2338274) for recovery in case of small angles |
+| Frame rate conversion |  Yes  |  Yes  |                                   Frame-by-frame approaches are naturally robust against frame rate change<br>(unless you have a synchronization issue with keys)                                  |
+|     Screencasting     |  Yes  |  Yes  |                                                                                                                                                                                                    |
+|       Camcording      |  Yes? |  Yes? |                                                                     Theoretically yes but needs to be confirmed by experiments                                                                     |
