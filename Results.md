@@ -19,6 +19,12 @@ Potential pitfalls: [10.1109/TSP.2004.833867](https://doi.org/10.1109/TSP.2004.8
 
 ## Performance
 
+### [Standard Sample Video (1080P) 1.92MB](https://github.com/eluv-io/blind-video-watermark/blob/main/examples/videos/bbb-short.mp4)
+
+- Resolution: 1080x1920
+- Duration: 4.43s
+- Frames: 133
+
 | Algorithm |      CPU:GPU      | Total time |    FPS    | Processes |
 |:---------:|:-----------------:|:----------:|:---------:|:---------:|
 |   `img`   | Apple M1 Pro Chip |   20.39s   | 6.52 it/s |     8     |
