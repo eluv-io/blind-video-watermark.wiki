@@ -19,6 +19,11 @@ Potential pitfalls: [10.1109/TSP.2004.833867](https://doi.org/10.1109/TSP.2004.8
 
 ## Performance
 
+| Algorithm |      CPU:GPU      | Total time |    FPS    | Processes |
+|:---------:|:-----------------:|:----------:|:---------:|:---------:|
+|   `img`   | Apple M1 Pro Chip |   20.39s   | 6.52 it/s |     8     |
+|   `seq`   | Apple M1 Pro Chip |   20.15s   | 6.60 it/s |     8     |
+
 ## Imperceptibility
 
 ## Robustness
