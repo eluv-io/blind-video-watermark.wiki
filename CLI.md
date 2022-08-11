@@ -77,5 +77,6 @@ bvw extract -a seq \              # use `seq` algorithm for extraction
     -k 123 456 789 \              # set [123, 456, 789] as keys (not providing all keys leads to incorrect sequence upon extraction)
     -str 1.0 \                    # set watermarking strength (the default is 1.0)
     -l 1 \                        # set length of each segment in sec (the default is 1)
-    -size 1080:1920               # set original video size in case of resizing for recovery (height:width)
+    -size 1080:1920 \             # set original video size in case of resizing for recovery (height:width)
+    -j 8                          # Use 8 processes
 ```
